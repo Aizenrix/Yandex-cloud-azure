@@ -1,0 +1,17 @@
+# Данные, окружения и ключи остаются локальными.
+.technodom-local/
+.technodom-enrollment
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.env
+.env.*
+state.json
+users.json
+session-secret
+*.pem
+*.key
+*.pub
+id_*
+known_hosts*

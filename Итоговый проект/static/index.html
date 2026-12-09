@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ТехноДом</title>
+  <link rel="stylesheet" href="/style.css">
+  <script defer src="/site.js"></script>
+</head>
+<body>
+  <header><strong>ТехноДом</strong><span id="identity"></span><button id="logout" type="button" hidden>Выйти</button></header>
+  <main>
+    <p id="message" role="status" hidden></p>
+    <section id="login-view" class="panel" hidden>
+      <h1>Вход в систему</h1>
+      <form id="login-form">
+        <label>Логин<input name="username" autocomplete="username" required></label>
+        <label>Пароль<input name="password" type="password" autocomplete="current-password" required></label>
+        <button>Войти</button>
+      </form>
+    </section>
+    <section id="workspace" hidden>
+      <nav id="navigation" aria-label="Разделы"></nav>
+      <section id="view" aria-live="polite"></section>
+    </section>
+  </main>
+</body>
+</html>
